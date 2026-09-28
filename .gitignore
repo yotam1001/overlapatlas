@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+overlapatlas-report.html
+report.html
+.DS_Store
+Thumbs.db
