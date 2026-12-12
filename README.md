@@ -1,5 +1,7 @@
 # OverlapAtlas
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/yotam1001)
+
 Find similar folder trees by **file content**, even when file names and subfolders differ. OverlapAtlas reads local files, ranks overlapping directories, and writes a standalone HTML report showing shared and unique files. It never moves or deletes source files.
 
 **[Product page](https://yotam1001.github.io/overlapatlas/)** · [Example screenshot and workflow](https://yotam1001.github.io/overlapatlas/#report)
